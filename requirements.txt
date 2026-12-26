@@ -1,0 +1,11 @@
+streamlit>=1.32
+torch
+torchvision
+numpy
+pandas
+Pillow
+matplotlib
+grad-cam
+lime
+scikit-image
+gdown>=5.2
